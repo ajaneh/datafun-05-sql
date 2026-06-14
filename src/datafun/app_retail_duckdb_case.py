@@ -104,7 +104,7 @@ def run_sql_query(con: duckdb.DuckDBPyConnection, sql_path: Path) -> None:
     result = con.execute(sql_text)
     rows = result.fetchall()
     columns = [col[0] for col in result.description]
-
+    # The first item in each tuple in result.description is the column name, so we extract those into a list.
     LOG.info("====================================")
     LOG.info(sql_path.name)
     LOG.info("====================================")
@@ -157,6 +157,12 @@ def main() -> None:
         # STEP 4: RUN KPI QUERY (ACTION-DRIVEN)
         # ----------------------------------------------------
         run_sql_query(con, SQL_DIR / "case_retail_query_kpi_revenue.sql")
+
+        # Phase 4, make a small technical edit
+        LOG.info(
+            "\nTechnical edit: Change total_revenue to avg_sale_amount in the SQL query, and add min/max sale amount."
+        )
+        run_sql_query(con, SQL_DIR / "alex_retail_query_kpi_filter_region.sql")
 
         LOG.info("========================")
         LOG.info("Executed successfully!")
