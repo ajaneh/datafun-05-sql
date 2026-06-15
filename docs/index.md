@@ -8,7 +8,7 @@ I explored the Civic Event data set. This had a parent table of 3 Civic Events, 
 
 ### Phase 4 Initial Modifications
 
-I initially made a small technical edit to the instructor's example by adding [a new SQL query](https://github.com/ajaneh/datafun-05-sql/tree/main/sql/duckdb/alex_retail_query_kpi_filter_regional.sql). This query looked at the minimum and maximum sales of 2 stores to see how those affected the sale average. The module ran as expected and the SQL query was output in the project log.
+I initially made a small technical edit to the instructor's example by adding [a new SQL query](https://github.com/ajaneh/datafun-05-sql/tree/main/sql/duckdb/alex_retail_query_kpi_filter_region.sql). This query looked at the minimum and maximum sales of 2 stores to see how those affected the sale average. The module ran as expected and the SQL query was output in the project log.
 
 ### Phase 5 Custom Project
 
