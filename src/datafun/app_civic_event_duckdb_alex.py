@@ -16,14 +16,14 @@ LOG: logging.Logger = get_logger("P05", level="DEBUG")
 
 ROOT_DIR: Final[Path] = Path.cwd()
 
-DATA_RAW_DIR: Final[Path] = ROOT_DIR / "data" / "raw" / "civic_event"
-DATA_PROCESSED_DIR: Final[Path] = ROOT_DIR / "data" / "processed" / "civic_event"
+DATA_RAW_DIR: Final[Path] = ROOT_DIR / "data" / "raw" / "civic_event_alex"
+DATA_PROCESSED_DIR: Final[Path] = ROOT_DIR / "data" / "processed" / "civic_event_alex"
 ARTIFACTS_DIR: Final[Path] = ROOT_DIR / "artifacts" / "duckdb"
 SQL_DIR: Final[Path] = ROOT_DIR / "sql" / "duckdb"
 
-CIVIC_EVENT_CSV: Final[Path] = DATA_RAW_DIR / "civic_event.csv"
-ATTENDANCE_CSV: Final[Path] = DATA_RAW_DIR / "attendance.csv"
-DB_PATH: Final[Path] = ARTIFACTS_DIR / "civic_event.duckdb"
+CIVIC_EVENT_CSV: Final[Path] = DATA_RAW_DIR / "alex_civic_event.csv"
+ATTENDANCE_CSV: Final[Path] = DATA_RAW_DIR / "alex_attendance.csv"
+DB_PATH: Final[Path] = ARTIFACTS_DIR / "alex_civic_event.duckdb"
 
 # === DECLARE HELPER FUNCTION:  READ SQL FROM PATH ===
 
@@ -145,20 +145,20 @@ def main() -> None:
         run_sql_query_and_export(
             con,
             SQL_DIR / "alex_civic_event_query_contribution_by_attendee.sql",
-            ARTIFACTS_DIR / "contribution_by_attendee.csv",
+            ARTIFACTS_DIR / "alex_contribution_by_attendee.csv",
         )
         LOG.info("\n========================\n")
         # More complex query
         run_sql_query_and_export(
             con,
             SQL_DIR / "alex_civic_event_query_contribution_by_event.sql",
-            ARTIFACTS_DIR / "contribution_by_event.csv",
+            ARTIFACTS_DIR / "alex_contribution_by_event.csv",
         )
         LOG.info("\n========================\n")
         run_sql_query_and_export(
             con,
             SQL_DIR / "alex_civic_event_query_count_checked_in.sql",
-            ARTIFACTS_DIR / "count_checked_in.csv",
+            ARTIFACTS_DIR / "alex_count_checked_in.csv",
         )
         LOG.info("\n========================\n")
         LOG.info("========================")

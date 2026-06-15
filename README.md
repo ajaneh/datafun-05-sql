@@ -6,33 +6,6 @@
 
 > Professional Python project: relational data and SQL analytics.
 
-Data analytics requires a variety of skills.
-This course builds capabilities through working projects.
-
-In the age of generative AI, durable skills are grounded in real work:
-setting up a professional environment,
-reading and running code,
-understanding the logic,
-and pushing work to a shared repository.
-Each project follows the structure of professional Python projects.
-We learn by doing.
-
-## This Project
-
-This project introduces **relational data and SQL** used when storing structured data in tables.
-Analysts are typically highly skilled at both SQL and Python.
-
-Sample datasets are provided in the `data/raw` folder
-across several topic domains:
-
-- **retail** - a store records many sales (the worked example)
-- **library** - a library branch manages many checkouts
-- **shelter** - a shelter manages many animal adoptions
-- **civic_event** - an event manages many attendees
-
-Each domain has two related tables in a 1-to-many relationship.
-You will run the retail example, then implement the same pipeline for a domain you choose.
-
 
 ## Command Reference
 
@@ -80,6 +53,9 @@ uvx pre-commit run --all-files
 uv run python -m datafun.app_retail_duckdb_case
 uv run python -m datafun.app_retail_sqlite_case
 
+#Run the custom pipeline
+uv run python -m datafun.app_civic_event_duckdb_alex
+
 # do chores
 uv run ruff format .
 uv run ruff check . --fix
@@ -110,6 +86,62 @@ You accidentally started Python interactive mode.
 It happens.
 Press `Ctrl+c` (both keys together) or `Ctrl+Z` then `Enter` on Windows.
 
-## DuckDB Example Output (Replace This with Yours and Describe)
+## My Custom Project
 
-TODO
+I created `alex_civic_event.duckdb`.
+
+### The query I found most interesting was Contribution Per Attendee
+
+| attendee_type | attendance_count | total_contribution | avg_contribution |
+| :------------ | :--------------: | :----------------: | ---------------: |
+| Vendor        |        6        |       460.0       |            76.67 |
+| Member        |        8        |       275.0       |            34.38 |
+| Guest         |        7        |       125.0       |            17.86 |
+| Student       |        5        |        10.0        |                2 |
+
+It's not surprising to see that members contributed more than guests or students. Attendees were only counted if they had checked in, to ensure more accurate averages.
+
+### Pipeline
+My pipeline generally followed the provided example. SQL queries were written in separate files then executed in python. I wanted to save the results of my queries so I added a "copy" feature to the run SQL query function.
+
+```python
+def run_sql_query_and_export(
+    con: duckdb.DuckDBPyConnection,
+    sql_path: Path,
+    csv_path: Path,
+) -> None:
+    """Run a query, log its results, and export the rows to CSV."""
+    LOG.info("")
+    LOG.info(f"RUN SQL query and export: {sql_path}")
+    sql_text = read_sql(sql_path)
+    query_text = sql_text
+
+    result = con.execute(query_text)
+    rows = result.fetchall()
+    columns = [col[0] for col in result.description]
+
+    LOG.info("====================================")
+    LOG.info(sql_path.name)
+    LOG.info("====================================")
+    LOG.info(", ".join(columns))
+
+    for row in rows:
+        LOG.info(", ".join(str(value) for value in row))
+
+    # DuckDB's COPY expects a single statement without a semicolon
+    query_text = sql_text.strip()
+    if query_text.endswith(";"):
+        query_text = query_text[:-1]
+
+    LOG.info(f"EXPORT CSV: {csv_path}")
+    con.execute(
+        f"""
+        COPY ({query_text})
+        TO '{csv_path.as_posix()}'
+        (HEADER, DELIMITER ',', QUOTE '"');
+        """
+    )
+    LOG.info(f"DONE EXPORT CSV: {csv_path}")
+```
+
+[SQL Files](sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql)

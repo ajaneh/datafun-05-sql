@@ -47,12 +47,12 @@ CREATE TABLE IF NOT EXISTS attendance (
 -- If we used SQLite, we would load data using Python and pandas.
 -- Load the parent (independent) table first.
 COPY civic_event
-FROM 'data/raw/civic_event/civic_event.csv'
+FROM 'data/raw/civic_event_alex/alex_civic_event.csv'
 (HEADER, DELIMITER ',', QUOTE '"', ESCAPE '"');
 
 -- Load the child (dependent) table second.
 COPY attendance
-FROM 'data/raw/civic_event/attendance.csv'
+FROM 'data/raw/civic_event_alex/alex_attendance.csv'
 (HEADER 1, DELIMITER ',', QUOTE '"', ESCAPE '"');
 
 --
