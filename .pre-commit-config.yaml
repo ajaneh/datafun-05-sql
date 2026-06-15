@@ -110,7 +110,7 @@ repos:
 
       - id: check-added-large-files
         name: C1) Prevent accidental commits of large binaries
-        args: [--maxkb=2000] # WHY: 2MB is a common threshold for large files
+        args: [--maxkb=2500] # WHY: OVERRODE TO ALLOW DB 2MB is a common threshold for large files
 
       - id: check-merge-conflict
         name: C2) Prevent committing merge conflicts

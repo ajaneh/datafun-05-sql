@@ -371,3 +371,860 @@
 2026-06-14 10:55:30 | INFO | P05 | Executed successfully!
 2026-06-14 10:55:30 | INFO | P05 | ========================
 2026-06-14 10:55:30 | INFO | P05 | END main()
+2026-06-15 08:52:24 | INFO | P05 | === RUN START ===
+2026-06-15 08:52:24 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 08:52:24 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 08:52:24 | INFO | P05 | python=3.14.0
+2026-06-15 08:52:24 | INFO | P05 | os=Windows 11
+2026-06-15 08:52:24 | INFO | P05 | shell=powershell
+2026-06-15 08:52:24 | INFO | P05 | cwd=.
+2026-06-15 08:52:24 | INFO | P05 | github_actions=False
+2026-06-15 08:52:24 | INFO | P05 | START main()
+2026-06-15 08:52:24 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 08:52:24 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 08:52:24 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 08:52:24 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 08:52:24 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 08:52:24 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 08:59:53 | INFO | P05 | === RUN START ===
+2026-06-15 08:59:53 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 08:59:53 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 08:59:53 | INFO | P05 | python=3.14.0
+2026-06-15 08:59:53 | INFO | P05 | os=Windows 11
+2026-06-15 08:59:53 | INFO | P05 | shell=powershell
+2026-06-15 08:59:53 | INFO | P05 | cwd=.
+2026-06-15 08:59:53 | INFO | P05 | github_actions=False
+2026-06-15 08:59:53 | INFO | P05 | START main()
+2026-06-15 08:59:53 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 08:59:53 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 08:59:53 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 08:59:53 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 08:59:53 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 08:59:53 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:00:40 | INFO | P05 | === RUN START ===
+2026-06-15 09:00:40 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:00:40 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:00:40 | INFO | P05 | python=3.14.0
+2026-06-15 09:00:40 | INFO | P05 | os=Windows 11
+2026-06-15 09:00:40 | INFO | P05 | shell=powershell
+2026-06-15 09:00:40 | INFO | P05 | cwd=.
+2026-06-15 09:00:40 | INFO | P05 | github_actions=False
+2026-06-15 09:00:40 | INFO | P05 | START main()
+2026-06-15 09:00:40 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:00:40 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:00:40 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:00:40 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:00:40 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:00:40 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civil_event_clean.sql
+2026-06-15 09:00:40 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civil_event_clean.sql
+2026-06-15 09:00:40 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civil_event_bootstrap.sql
+2026-06-15 09:00:40 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civil_event_bootstrap.sql
+2026-06-15 09:00:40 | INFO | P05 | 
+2026-06-15 09:00:40 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civil_event_query_contribution_by_attendee.sql
+2026-06-15 09:05:11 | INFO | P05 | === RUN START ===
+2026-06-15 09:05:11 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:05:11 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:05:11 | INFO | P05 | python=3.14.0
+2026-06-15 09:05:11 | INFO | P05 | os=Windows 11
+2026-06-15 09:05:11 | INFO | P05 | shell=powershell
+2026-06-15 09:05:11 | INFO | P05 | cwd=.
+2026-06-15 09:05:11 | INFO | P05 | github_actions=False
+2026-06-15 09:05:11 | INFO | P05 | START main()
+2026-06-15 09:05:11 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:05:11 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:05:11 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:05:11 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:05:11 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:05:11 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:05:11 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:05:11 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:05:11 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:05:11 | INFO | P05 | 
+2026-06-15 09:05:11 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:05:11 | INFO | P05 | ====================================
+2026-06-15 09:05:11 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:05:11 | INFO | P05 | ====================================
+2026-06-15 09:05:11 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:05:11 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:05:11 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:05:11 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:05:11 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:05:11 | INFO | P05 | ========================
+2026-06-15 09:05:11 | INFO | P05 | Executed successfully!
+2026-06-15 09:05:11 | INFO | P05 | ========================
+2026-06-15 09:05:11 | INFO | P05 | END main()
+2026-06-15 09:17:27 | INFO | P05 | === RUN START ===
+2026-06-15 09:17:27 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:17:27 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:17:27 | INFO | P05 | python=3.14.0
+2026-06-15 09:17:27 | INFO | P05 | os=Windows 11
+2026-06-15 09:17:27 | INFO | P05 | shell=powershell
+2026-06-15 09:17:27 | INFO | P05 | cwd=.
+2026-06-15 09:17:27 | INFO | P05 | github_actions=False
+2026-06-15 09:17:27 | INFO | P05 | START main()
+2026-06-15 09:17:27 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:17:27 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:17:27 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:17:27 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:17:27 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:17:27 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:17:27 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:17:27 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:17:27 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:17:27 | INFO | P05 | How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:17:27 | INFO | P05 | 
+2026-06-15 09:17:27 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:17:27 | INFO | P05 | ====================================
+2026-06-15 09:17:27 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:17:27 | INFO | P05 | ====================================
+2026-06-15 09:17:27 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:17:27 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:17:27 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:17:27 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:17:27 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:17:27 | INFO | P05 | 
+2026-06-15 09:17:27 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:18:38 | INFO | P05 | === RUN START ===
+2026-06-15 09:18:38 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:18:38 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:18:38 | INFO | P05 | python=3.14.0
+2026-06-15 09:18:39 | INFO | P05 | os=Windows 11
+2026-06-15 09:18:39 | INFO | P05 | shell=powershell
+2026-06-15 09:18:39 | INFO | P05 | cwd=.
+2026-06-15 09:18:39 | INFO | P05 | github_actions=False
+2026-06-15 09:18:39 | INFO | P05 | START main()
+2026-06-15 09:18:39 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:18:39 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:18:39 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:18:39 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:18:39 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:18:39 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:18:39 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:18:39 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:18:39 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:18:39 | INFO | P05 | How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:18:39 | INFO | P05 | 
+2026-06-15 09:18:39 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:18:39 | INFO | P05 | ====================================
+2026-06-15 09:18:39 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:18:39 | INFO | P05 | ====================================
+2026-06-15 09:18:39 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:18:39 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:18:39 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:18:39 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:18:39 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:18:39 | INFO | P05 | 
+2026-06-15 09:18:39 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:18:49 | INFO | P05 | === RUN START ===
+2026-06-15 09:18:49 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:18:49 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:18:49 | INFO | P05 | python=3.14.0
+2026-06-15 09:18:49 | INFO | P05 | os=Windows 11
+2026-06-15 09:18:49 | INFO | P05 | shell=powershell
+2026-06-15 09:18:49 | INFO | P05 | cwd=.
+2026-06-15 09:18:49 | INFO | P05 | github_actions=False
+2026-06-15 09:18:49 | INFO | P05 | START main()
+2026-06-15 09:18:49 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:18:49 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:18:49 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:18:49 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:18:49 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:18:49 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:18:49 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:18:49 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:18:49 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:18:49 | INFO | P05 | How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:18:49 | INFO | P05 | 
+2026-06-15 09:18:49 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:18:49 | INFO | P05 | ====================================
+2026-06-15 09:18:49 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:18:49 | INFO | P05 | ====================================
+2026-06-15 09:18:49 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:18:49 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:18:49 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:18:49 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:18:49 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:18:49 | INFO | P05 | 
+2026-06-15 09:18:49 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:19:45 | INFO | P05 | === RUN START ===
+2026-06-15 09:19:45 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:19:45 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:19:45 | INFO | P05 | python=3.14.0
+2026-06-15 09:19:45 | INFO | P05 | os=Windows 11
+2026-06-15 09:19:45 | INFO | P05 | shell=powershell
+2026-06-15 09:19:45 | INFO | P05 | cwd=.
+2026-06-15 09:19:45 | INFO | P05 | github_actions=False
+2026-06-15 09:19:45 | INFO | P05 | START main()
+2026-06-15 09:19:45 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:19:45 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:19:45 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:19:45 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:19:45 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:19:45 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:19:45 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:19:45 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:19:45 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:19:45 | INFO | P05 | How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:19:45 | INFO | P05 | 
+2026-06-15 09:19:45 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:19:45 | INFO | P05 | ====================================
+2026-06-15 09:19:45 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:19:45 | INFO | P05 | ====================================
+2026-06-15 09:19:45 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:19:45 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:19:45 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:19:45 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:19:45 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:19:45 | INFO | P05 | 
+2026-06-15 09:19:45 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:19:45 | INFO | P05 | ====================================
+2026-06-15 09:19:45 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:19:45 | INFO | P05 | ====================================
+2026-06-15 09:19:45 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 09:19:45 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 09:19:45 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 09:19:45 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 09:19:45 | INFO | P05 | ========================
+2026-06-15 09:19:45 | INFO | P05 | Executed successfully!
+2026-06-15 09:19:45 | INFO | P05 | ========================
+2026-06-15 09:19:45 | INFO | P05 | END main()
+2026-06-15 09:29:26 | INFO | P05 | === RUN START ===
+2026-06-15 09:29:26 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:29:26 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:29:26 | INFO | P05 | python=3.14.0
+2026-06-15 09:29:26 | INFO | P05 | os=Windows 11
+2026-06-15 09:29:26 | INFO | P05 | shell=powershell
+2026-06-15 09:29:26 | INFO | P05 | cwd=.
+2026-06-15 09:29:26 | INFO | P05 | github_actions=False
+2026-06-15 09:29:26 | INFO | P05 | START main()
+2026-06-15 09:29:26 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:29:26 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:29:26 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:29:26 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:29:26 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:29:26 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:29:26 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:29:26 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:29:26 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:29:26 | INFO | P05 | How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:29:26 | INFO | P05 | 
+2026-06-15 09:29:26 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:29:26 | INFO | P05 | ====================================
+2026-06-15 09:29:26 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:29:26 | INFO | P05 | ====================================
+2026-06-15 09:29:26 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:29:26 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:29:26 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:29:26 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:29:26 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:29:26 | INFO | P05 | 
+2026-06-15 09:29:26 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:29:26 | INFO | P05 | ====================================
+2026-06-15 09:29:26 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:29:26 | INFO | P05 | ====================================
+2026-06-15 09:29:26 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 09:29:26 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 09:29:26 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 09:29:26 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 09:29:26 | INFO | P05 | 
+2026-06-15 09:29:26 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 09:29:26 | INFO | P05 | ====================================
+2026-06-15 09:29:26 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 09:29:26 | INFO | P05 | ====================================
+2026-06-15 09:29:26 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 09:29:26 | INFO | P05 | Vendor, 0, 6
+2026-06-15 09:29:26 | INFO | P05 | Member, 1, 8
+2026-06-15 09:29:26 | INFO | P05 | Guest, 2, 7
+2026-06-15 09:29:26 | INFO | P05 | Student, 1, 5
+2026-06-15 09:29:26 | INFO | P05 | ========================
+2026-06-15 09:29:26 | INFO | P05 | Executed successfully!
+2026-06-15 09:29:26 | INFO | P05 | ========================
+2026-06-15 09:29:26 | INFO | P05 | END main()
+2026-06-15 09:30:30 | INFO | P05 | === RUN START ===
+2026-06-15 09:30:30 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:30:30 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:30:30 | INFO | P05 | python=3.14.0
+2026-06-15 09:30:30 | INFO | P05 | os=Windows 11
+2026-06-15 09:30:30 | INFO | P05 | shell=powershell
+2026-06-15 09:30:30 | INFO | P05 | cwd=.
+2026-06-15 09:30:30 | INFO | P05 | github_actions=False
+2026-06-15 09:30:30 | INFO | P05 | START main()
+2026-06-15 09:30:30 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:30:30 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:30:30 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:30:30 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:30:30 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:30:30 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:30:30 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:30:30 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:30:30 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:30:30 | INFO | P05 | 
+
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:30:30 | INFO | P05 | 
+2026-06-15 09:30:30 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:30:30 | INFO | P05 | ====================================
+2026-06-15 09:30:30 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:30:30 | INFO | P05 | ====================================
+2026-06-15 09:30:30 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:30:30 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:30:30 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:30:30 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:30:30 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:30:30 | INFO | P05 | 
+========================
+
+2026-06-15 09:30:30 | INFO | P05 | 
+2026-06-15 09:30:30 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:30:30 | INFO | P05 | ====================================
+2026-06-15 09:30:30 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:30:30 | INFO | P05 | ====================================
+2026-06-15 09:30:30 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 09:30:30 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 09:30:30 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 09:30:30 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 09:30:30 | INFO | P05 | 
+========================
+
+2026-06-15 09:30:30 | INFO | P05 | 
+2026-06-15 09:30:30 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 09:30:30 | INFO | P05 | ====================================
+2026-06-15 09:30:30 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 09:30:30 | INFO | P05 | ====================================
+2026-06-15 09:30:30 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 09:30:30 | INFO | P05 | Vendor, 0, 6
+2026-06-15 09:30:30 | INFO | P05 | Student, 1, 5
+2026-06-15 09:30:30 | INFO | P05 | Member, 1, 8
+2026-06-15 09:30:30 | INFO | P05 | Guest, 2, 7
+2026-06-15 09:30:30 | INFO | P05 | 
+========================
+
+2026-06-15 09:30:30 | INFO | P05 | ========================
+2026-06-15 09:30:30 | INFO | P05 | Executed successfully!
+2026-06-15 09:30:30 | INFO | P05 | ========================
+2026-06-15 09:30:30 | INFO | P05 | END main()
+2026-06-15 09:32:20 | INFO | P05 | === RUN START ===
+2026-06-15 09:32:20 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 09:32:20 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 09:32:20 | INFO | P05 | python=3.14.0
+2026-06-15 09:32:20 | INFO | P05 | os=Windows 11
+2026-06-15 09:32:20 | INFO | P05 | shell=powershell
+2026-06-15 09:32:20 | INFO | P05 | cwd=.
+2026-06-15 09:32:20 | INFO | P05 | github_actions=False
+2026-06-15 09:32:20 | INFO | P05 | START main()
+2026-06-15 09:32:20 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 09:32:20 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 09:32:20 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 09:32:20 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 09:32:20 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 09:32:20 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:32:20 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 09:32:20 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:32:20 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 09:32:20 | INFO | P05 | 
+========================
+
+2026-06-15 09:32:20 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 09:32:20 | INFO | P05 | 
+2026-06-15 09:32:20 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:32:20 | INFO | P05 | ====================================
+2026-06-15 09:32:20 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 09:32:20 | INFO | P05 | ====================================
+2026-06-15 09:32:20 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 09:32:20 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 09:32:20 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 09:32:20 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 09:32:20 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 09:32:20 | INFO | P05 | 
+========================
+
+2026-06-15 09:32:20 | INFO | P05 | 
+2026-06-15 09:32:20 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:32:20 | INFO | P05 | ====================================
+2026-06-15 09:32:20 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 09:32:20 | INFO | P05 | ====================================
+2026-06-15 09:32:20 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 09:32:20 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 09:32:20 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 09:32:20 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 09:32:20 | INFO | P05 | 
+========================
+
+2026-06-15 09:32:20 | INFO | P05 | 
+2026-06-15 09:32:20 | INFO | P05 | RUN SQL query: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 09:32:20 | INFO | P05 | ====================================
+2026-06-15 09:32:20 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 09:32:20 | INFO | P05 | ====================================
+2026-06-15 09:32:20 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 09:32:20 | INFO | P05 | Student, 1, 5
+2026-06-15 09:32:20 | INFO | P05 | Member, 1, 8
+2026-06-15 09:32:20 | INFO | P05 | Guest, 2, 7
+2026-06-15 09:32:20 | INFO | P05 | Vendor, 0, 6
+2026-06-15 09:32:20 | INFO | P05 | 
+========================
+
+2026-06-15 09:32:20 | INFO | P05 | ========================
+2026-06-15 09:32:20 | INFO | P05 | Executed successfully!
+2026-06-15 09:32:20 | INFO | P05 | ========================
+2026-06-15 09:32:20 | INFO | P05 | END main()
+2026-06-15 10:02:31 | INFO | P05 | === RUN START ===
+2026-06-15 10:02:31 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:02:31 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:02:31 | INFO | P05 | python=3.14.0
+2026-06-15 10:02:31 | INFO | P05 | os=Windows 11
+2026-06-15 10:02:31 | INFO | P05 | shell=powershell
+2026-06-15 10:02:31 | INFO | P05 | cwd=.
+2026-06-15 10:02:31 | INFO | P05 | github_actions=False
+2026-06-15 10:02:31 | INFO | P05 | START main()
+2026-06-15 10:02:31 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:02:31 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:02:31 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:02:31 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:02:31 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:02:31 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:02:31 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:02:31 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:02:31 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:02:31 | INFO | P05 | 
+========================
+
+2026-06-15 10:02:31 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:02:31 | INFO | P05 | 
+2026-06-15 10:02:31 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:02:31 | INFO | P05 | ====================================
+2026-06-15 10:02:31 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:02:31 | INFO | P05 | ====================================
+2026-06-15 10:02:31 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:02:31 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:02:31 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:02:31 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:02:31 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:02:31 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:02:31 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:02:31 | INFO | P05 | 
+========================
+
+2026-06-15 10:02:31 | INFO | P05 | 
+2026-06-15 10:02:31 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:02:31 | INFO | P05 | ====================================
+2026-06-15 10:02:31 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:02:31 | INFO | P05 | ====================================
+2026-06-15 10:02:31 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 10:02:31 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 10:02:31 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 10:02:31 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 10:02:31 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:02:31 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:02:31 | INFO | P05 | 
+========================
+
+2026-06-15 10:02:31 | INFO | P05 | 
+2026-06-15 10:02:31 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:02:31 | INFO | P05 | ====================================
+2026-06-15 10:02:31 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:02:31 | INFO | P05 | ====================================
+2026-06-15 10:02:31 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 10:02:31 | INFO | P05 | Vendor, 0, 6
+2026-06-15 10:02:31 | INFO | P05 | Member, 1, 8
+2026-06-15 10:02:31 | INFO | P05 | Guest, 2, 7
+2026-06-15 10:02:31 | INFO | P05 | Student, 1, 5
+2026-06-15 10:02:31 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:02:31 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:02:31 | INFO | P05 | 
+========================
+
+2026-06-15 10:02:31 | INFO | P05 | ========================
+2026-06-15 10:02:31 | INFO | P05 | Executed successfully!
+2026-06-15 10:02:31 | INFO | P05 | ========================
+2026-06-15 10:02:32 | INFO | P05 | END main()
+2026-06-15 10:03:36 | INFO | P05 | === RUN START ===
+2026-06-15 10:03:36 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:03:36 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:03:36 | INFO | P05 | python=3.14.0
+2026-06-15 10:03:37 | INFO | P05 | os=Windows 11
+2026-06-15 10:03:37 | INFO | P05 | shell=powershell
+2026-06-15 10:03:37 | INFO | P05 | cwd=.
+2026-06-15 10:03:37 | INFO | P05 | github_actions=False
+2026-06-15 10:03:37 | INFO | P05 | START main()
+2026-06-15 10:03:37 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:03:37 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:03:37 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:03:37 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:03:37 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:03:37 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:03:37 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:03:37 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:03:37 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:03:37 | INFO | P05 | 
+========================
+
+2026-06-15 10:03:37 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:03:37 | INFO | P05 | 
+2026-06-15 10:03:37 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:03:37 | INFO | P05 | ====================================
+2026-06-15 10:03:37 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:03:37 | INFO | P05 | ====================================
+2026-06-15 10:03:37 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:03:37 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:03:37 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:03:37 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:03:37 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:03:37 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:03:37 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:03:37 | INFO | P05 | 
+========================
+
+2026-06-15 10:03:37 | INFO | P05 | 
+2026-06-15 10:03:37 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:03:37 | INFO | P05 | ====================================
+2026-06-15 10:03:37 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:03:37 | INFO | P05 | ====================================
+2026-06-15 10:03:37 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 10:03:37 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 10:03:37 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 10:03:37 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 10:03:37 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:03:37 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:03:37 | INFO | P05 | 
+========================
+
+2026-06-15 10:03:37 | INFO | P05 | 
+2026-06-15 10:03:37 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:03:37 | INFO | P05 | ====================================
+2026-06-15 10:03:37 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:03:37 | INFO | P05 | ====================================
+2026-06-15 10:03:37 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 10:03:37 | INFO | P05 | Vendor, 0, 6
+2026-06-15 10:03:37 | INFO | P05 | Student, 1, 5
+2026-06-15 10:03:37 | INFO | P05 | Member, 1, 8
+2026-06-15 10:03:37 | INFO | P05 | Guest, 2, 7
+2026-06-15 10:03:37 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:03:37 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:03:37 | INFO | P05 | 
+========================
+
+2026-06-15 10:03:37 | INFO | P05 | ========================
+2026-06-15 10:03:37 | INFO | P05 | Executed successfully!
+2026-06-15 10:03:37 | INFO | P05 | ========================
+2026-06-15 10:03:37 | INFO | P05 | END main()
+2026-06-15 10:07:31 | INFO | P05 | === RUN START ===
+2026-06-15 10:07:31 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:07:31 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:07:31 | INFO | P05 | python=3.14.0
+2026-06-15 10:07:31 | INFO | P05 | os=Windows 11
+2026-06-15 10:07:31 | INFO | P05 | shell=powershell
+2026-06-15 10:07:31 | INFO | P05 | cwd=.
+2026-06-15 10:07:31 | INFO | P05 | github_actions=False
+2026-06-15 10:07:31 | INFO | P05 | START main()
+2026-06-15 10:07:31 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:07:31 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:07:31 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:07:31 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:07:31 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:07:31 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:07:31 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:07:31 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:07:31 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:07:31 | INFO | P05 | 
+========================
+
+2026-06-15 10:07:31 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:07:31 | INFO | P05 | 
+2026-06-15 10:07:31 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:07:31 | INFO | P05 | ====================================
+2026-06-15 10:07:31 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:07:31 | INFO | P05 | ====================================
+2026-06-15 10:07:31 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:07:31 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:07:31 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:07:31 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:07:31 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:07:31 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:09:22 | INFO | P05 | === RUN START ===
+2026-06-15 10:09:22 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:09:22 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:09:22 | INFO | P05 | python=3.14.0
+2026-06-15 10:09:22 | INFO | P05 | os=Windows 11
+2026-06-15 10:09:22 | INFO | P05 | shell=powershell
+2026-06-15 10:09:22 | INFO | P05 | cwd=.
+2026-06-15 10:09:22 | INFO | P05 | github_actions=False
+2026-06-15 10:09:22 | INFO | P05 | START main()
+2026-06-15 10:09:22 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:09:22 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:09:22 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:09:22 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:09:22 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:09:22 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:09:22 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:09:22 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:09:22 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:09:22 | INFO | P05 | 
+========================
+
+2026-06-15 10:09:22 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:09:22 | INFO | P05 | 
+2026-06-15 10:09:22 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:09:22 | INFO | P05 | ====================================
+2026-06-15 10:09:22 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:09:22 | INFO | P05 | ====================================
+2026-06-15 10:09:22 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:09:22 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:09:22 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:09:22 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:09:22 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:09:22 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:09:22 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:09:22 | INFO | P05 | 
+========================
+
+2026-06-15 10:09:22 | INFO | P05 | 
+2026-06-15 10:09:22 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:09:22 | INFO | P05 | ====================================
+2026-06-15 10:09:22 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:09:22 | INFO | P05 | ====================================
+2026-06-15 10:09:22 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 10:09:22 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 10:09:22 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 10:09:22 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 10:09:22 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:09:22 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:09:22 | INFO | P05 | 
+========================
+
+2026-06-15 10:09:22 | INFO | P05 | 
+2026-06-15 10:09:22 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:09:22 | INFO | P05 | ====================================
+2026-06-15 10:09:22 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:09:22 | INFO | P05 | ====================================
+2026-06-15 10:09:22 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 10:09:22 | INFO | P05 | Student, 1, 5
+2026-06-15 10:09:22 | INFO | P05 | Member, 1, 8
+2026-06-15 10:09:22 | INFO | P05 | Guest, 2, 7
+2026-06-15 10:09:22 | INFO | P05 | Vendor, 0, 6
+2026-06-15 10:09:22 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:09:22 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:09:22 | INFO | P05 | 
+========================
+
+2026-06-15 10:09:22 | INFO | P05 | ========================
+2026-06-15 10:09:22 | INFO | P05 | Executed successfully!
+2026-06-15 10:09:22 | INFO | P05 | ========================
+2026-06-15 10:09:22 | INFO | P05 | END main()
+2026-06-15 10:10:40 | INFO | P05 | === RUN START ===
+2026-06-15 10:10:40 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:10:40 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:10:40 | INFO | P05 | python=3.14.0
+2026-06-15 10:10:40 | INFO | P05 | os=Windows 11
+2026-06-15 10:10:40 | INFO | P05 | shell=powershell
+2026-06-15 10:10:40 | INFO | P05 | cwd=.
+2026-06-15 10:10:40 | INFO | P05 | github_actions=False
+2026-06-15 10:10:40 | INFO | P05 | START main()
+2026-06-15 10:10:40 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:10:40 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:10:40 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:10:40 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:10:40 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:10:40 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:10:40 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:10:40 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:10:40 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:10:40 | INFO | P05 | 
+========================
+
+2026-06-15 10:10:40 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:10:40 | INFO | P05 | 
+2026-06-15 10:10:40 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:10:40 | INFO | P05 | ====================================
+2026-06-15 10:10:40 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:10:40 | INFO | P05 | ====================================
+2026-06-15 10:10:40 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:10:40 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:10:40 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:10:40 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:10:40 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:10:40 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:10:40 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:10:40 | INFO | P05 | 
+========================
+
+2026-06-15 10:10:40 | INFO | P05 | 
+2026-06-15 10:10:40 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:10:40 | INFO | P05 | ====================================
+2026-06-15 10:10:40 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:10:40 | INFO | P05 | ====================================
+2026-06-15 10:10:40 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 10:10:40 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 10:10:40 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 10:10:40 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 10:10:40 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:10:40 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:10:40 | INFO | P05 | 
+========================
+
+2026-06-15 10:10:40 | INFO | P05 | 
+2026-06-15 10:10:40 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:10:40 | INFO | P05 | ====================================
+2026-06-15 10:10:40 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:10:40 | INFO | P05 | ====================================
+2026-06-15 10:10:40 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 10:10:40 | INFO | P05 | Student, 1, 5
+2026-06-15 10:10:40 | INFO | P05 | Member, 1, 8
+2026-06-15 10:10:40 | INFO | P05 | Guest, 2, 7
+2026-06-15 10:10:40 | INFO | P05 | Vendor, 0, 6
+2026-06-15 10:10:40 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:10:40 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:10:40 | INFO | P05 | 
+========================
+
+2026-06-15 10:10:40 | INFO | P05 | ========================
+2026-06-15 10:10:40 | INFO | P05 | Executed successfully!
+2026-06-15 10:10:40 | INFO | P05 | ========================
+2026-06-15 10:10:40 | INFO | P05 | END main()
+2026-06-15 10:15:46 | INFO | P05 | === RUN START ===
+2026-06-15 10:15:46 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:15:46 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:15:46 | INFO | P05 | python=3.14.0
+2026-06-15 10:15:47 | INFO | P05 | os=Windows 11
+2026-06-15 10:15:47 | INFO | P05 | shell=powershell
+2026-06-15 10:15:47 | INFO | P05 | cwd=.
+2026-06-15 10:15:47 | INFO | P05 | github_actions=False
+2026-06-15 10:15:47 | INFO | P05 | START main()
+2026-06-15 10:15:47 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:15:47 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:15:47 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:15:47 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:15:47 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:15:47 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:15:47 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:15:47 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:15:47 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:15:47 | INFO | P05 | 
+========================
+
+2026-06-15 10:15:47 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:15:47 | INFO | P05 | 
+2026-06-15 10:15:47 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:15:47 | INFO | P05 | ====================================
+2026-06-15 10:15:47 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:15:47 | INFO | P05 | ====================================
+2026-06-15 10:15:47 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:15:47 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:15:47 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:15:47 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:15:47 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:15:47 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:15:47 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:15:47 | INFO | P05 | 
+========================
+
+2026-06-15 10:15:47 | INFO | P05 | 
+2026-06-15 10:15:47 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:15:47 | INFO | P05 | ====================================
+2026-06-15 10:15:47 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:15:47 | INFO | P05 | ====================================
+2026-06-15 10:15:47 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 10:15:47 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 10:15:47 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 10:15:47 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 10:15:47 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:15:47 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:15:47 | INFO | P05 | 
+========================
+
+2026-06-15 10:15:47 | INFO | P05 | 
+2026-06-15 10:15:47 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:15:47 | INFO | P05 | ====================================
+2026-06-15 10:15:47 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:15:47 | INFO | P05 | ====================================
+2026-06-15 10:15:47 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 10:15:47 | INFO | P05 | Vendor, 0, 6
+2026-06-15 10:15:47 | INFO | P05 | Student, 1, 5
+2026-06-15 10:15:47 | INFO | P05 | Member, 1, 8
+2026-06-15 10:15:47 | INFO | P05 | Guest, 2, 7
+2026-06-15 10:15:47 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:15:47 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:15:47 | INFO | P05 | 
+========================
+
+2026-06-15 10:15:47 | INFO | P05 | ========================
+2026-06-15 10:15:47 | INFO | P05 | Executed successfully!
+2026-06-15 10:15:47 | INFO | P05 | ========================
+2026-06-15 10:15:47 | INFO | P05 | END main()
+2026-06-15 10:17:11 | INFO | P05 | === RUN START ===
+2026-06-15 10:17:11 | INFO | P05 | project=P05 Civic Event Pipeline (DuckDB)
+2026-06-15 10:17:11 | INFO | P05 | repo_dir=datafun-05-sql
+2026-06-15 10:17:11 | INFO | P05 | python=3.14.0
+2026-06-15 10:17:11 | INFO | P05 | os=Windows 11
+2026-06-15 10:17:11 | INFO | P05 | shell=powershell
+2026-06-15 10:17:11 | INFO | P05 | cwd=.
+2026-06-15 10:17:11 | INFO | P05 | github_actions=False
+2026-06-15 10:17:11 | INFO | P05 | START main()
+2026-06-15 10:17:11 | INFO | P05 | ROOT_DIR: C:\Repos\datafun-05-sql
+2026-06-15 10:17:11 | INFO | P05 | DATA_RAW_DIR: C:\Repos\datafun-05-sql\data\raw\civic_event
+2026-06-15 10:17:11 | INFO | P05 | DATA_PROCESSED_DIR: C:\Repos\datafun-05-sql\data\processed\civic_event
+2026-06-15 10:17:11 | INFO | P05 | SQL_DIR: C:\Repos\datafun-05-sql\sql\duckdb
+2026-06-15 10:17:11 | INFO | P05 | DB_PATH: C:\Repos\datafun-05-sql\artifacts\duckdb\civic_event.duckdb
+2026-06-15 10:17:11 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:17:11 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_clean.sql
+2026-06-15 10:17:11 | INFO | P05 | RUN SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:17:11 | INFO | P05 | DONE SQL script: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_bootstrap.sql
+2026-06-15 10:17:11 | INFO | P05 | 
+========================
+
+2026-06-15 10:17:11 | INFO | P05 | 
+How Does Attendee Type Correlate With Contributions?
+2026-06-15 10:17:11 | INFO | P05 | 
+2026-06-15 10:17:11 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:17:11 | INFO | P05 | ====================================
+2026-06-15 10:17:11 | INFO | P05 | alex_civic_event_query_contribution_by_attendee.sql
+2026-06-15 10:17:11 | INFO | P05 | ====================================
+2026-06-15 10:17:11 | INFO | P05 | attendee_type, attendance_count, total_contribution, avg_contribution
+2026-06-15 10:17:11 | INFO | P05 | Vendor, 6, 460.0, 76.67
+2026-06-15 10:17:11 | INFO | P05 | Member, 9, 275.0, 30.56
+2026-06-15 10:17:11 | INFO | P05 | Guest, 9, 125.0, 13.89
+2026-06-15 10:17:11 | INFO | P05 | Student, 6, 10.0, 1.67
+2026-06-15 10:17:11 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:17:11 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_attendee.csv
+2026-06-15 10:17:11 | INFO | P05 | 
+========================
+
+2026-06-15 10:17:11 | INFO | P05 | 
+2026-06-15 10:17:11 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:17:11 | INFO | P05 | ====================================
+2026-06-15 10:17:11 | INFO | P05 | alex_civic_event_query_contribution_by_event.sql
+2026-06-15 10:17:11 | INFO | P05 | ====================================
+2026-06-15 10:17:11 | INFO | P05 | civic_event_id, event_name, organizer, attendee_count, total_total_contribution, avg_contribution
+2026-06-15 10:17:11 | INFO | P05 | E001, Winter Fundraiser, Community Council, 10, 405.0, 40.5
+2026-06-15 10:17:11 | INFO | P05 | E003, Arts Fair, Arts Alliance, 10, 280.0, 28.0
+2026-06-15 10:17:11 | INFO | P05 | E002, Tech Meetup, North Tech Group, 10, 185.0, 18.5
+2026-06-15 10:17:11 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:17:11 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\contribution_by_event.csv
+2026-06-15 10:17:11 | INFO | P05 | 
+========================
+
+2026-06-15 10:17:11 | INFO | P05 | 
+2026-06-15 10:17:11 | INFO | P05 | RUN SQL query and export: C:\Repos\datafun-05-sql\sql\duckdb\alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:17:11 | INFO | P05 | ====================================
+2026-06-15 10:17:11 | INFO | P05 | alex_civic_event_query_count_checked_in.sql
+2026-06-15 10:17:11 | INFO | P05 | ====================================
+2026-06-15 10:17:11 | INFO | P05 | attendee_type, Absence_Count, Attended
+2026-06-15 10:17:11 | INFO | P05 | Vendor, 0, 6
+2026-06-15 10:17:11 | INFO | P05 | Member, 1, 8
+2026-06-15 10:17:11 | INFO | P05 | Guest, 2, 7
+2026-06-15 10:17:11 | INFO | P05 | Student, 1, 5
+2026-06-15 10:17:11 | INFO | P05 | EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:17:11 | INFO | P05 | DONE EXPORT CSV: C:\Repos\datafun-05-sql\artifacts\duckdb\count_checked_in.csv
+2026-06-15 10:17:11 | INFO | P05 | 
+========================
+
+2026-06-15 10:17:11 | INFO | P05 | ========================
+2026-06-15 10:17:11 | INFO | P05 | Executed successfully!
+2026-06-15 10:17:11 | INFO | P05 | ========================
+2026-06-15 10:17:11 | INFO | P05 | END main()

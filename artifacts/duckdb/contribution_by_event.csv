@@ -1,0 +1,4 @@
+civic_event_id,event_name,organizer,attendee_count,total_total_contribution,avg_contribution
+E001,Winter Fundraiser,Community Council,10,405.0,40.5
+E003,Arts Fair,Arts Alliance,10,280.0,28.0
+E002,Tech Meetup,North Tech Group,10,185.0,18.5
